@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Барбершоп «Бородинский»</title>
+</head>
+<body>
+  <header class="page-header">
+    <a class="page-header__logo" href="./index.html">
+      <img src="img/logotype-mobile.svg" width="226" height="30" alt="Барбершоп «Бородинский»">
+    </a>
+    <nav class="main-nav">
+      <button class="main-nav__toggle" type="button"><span class="visually-hidden">Открыть меню</span></button>
+      <div class="main-nav__wrapper">
+        <ul class="main-nav__list site-list">
+          <li class="site-list__item">
+            <a href="index.html">
+              Главная
+              </a>
+          </li>
+          <li class="site-list__item">
+            <a href="photo.html">
+              Наши работы
+            </a>
+          </li>
+          <li class="site-list__item site-list__item--active">
+            <a>
+              Записаться
+            </a>
+          </li>
+          <li class="site-list__item">
+            <a href="#">
+              Контакты
+            </a>
+          </li>
+          <li class="site-list__item">
+            <a href="#">
+              HTML Academy
+            </a>
+          </li>
+        </ul>
+        <div class="main-nav__list user-list">
+          <a class="user-list__login" href="login.html">
+            <svg class="user-list__login-icon" width="16" height="16">
+              <use xlink:href="img/sprite.svg"></use>
+            </svg>
+            Войти
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page__main page-main">
+      <h1 class="page-main__heading">Запись на стрижку</h1>
+
+      <section class="page-main__section form">
+        <h2 class="visually-hidden">Форма записи</h2>
+
+        <form class="form__body" method="post" action="https://echo.htmlacademy.ru/">
+          <fieldset class="form__group field-group">
+            <legend class="visually-hidden">Данные клиента</legend>
+
+            <ul class="field-group__list">
+              <li class="field-group__item">
+                <label class="field">
+                  <input class="field__input" name="client-lastname" type="text" placeholder="Фамилия" required>
+                </label>
+              </li>
+              <li class="field-group__item">
+                <label class="field">
+                  <input class="field__input" name="client-name" type="text" placeholder="Имя" required>
+                </label>
+              </li>
+              <li class="field-group__item">
+                <label class="field">
+                  <input class="field__input" name="client-patronymic" type="text" placeholder="Отчество">
+                </label>
+              </li>
+            </ul>
+          </fieldset>
+
+          <fieldset class="form__group field-group">
+            <legend class="visually-hidden">Контактные данные клиента</legend>
+
+            <ul class="field-group__list">
+              <li class="field-group__item">
+                <label class="field">
+                  <input class="field__input" name="phone" type="tel" placeholder="Контактный телефон" required>
+                </label>
+              </li>
+              <li class="field-group__item">
+                <label class="field">
+                  <input class="field__input" name="e-mail" type="email" placeholder="Контактный e-mail" required>
+                </label>
+              </li>
+            </ul>
+          </fieldset>
+
+          <div class="form__group field-group">
+            <label class="visually-hidden" for="comment">Комментарий</label>
+            <div class="field">
+              <textarea class="field__input" name="comment" id="comment" rows="5" placeholder="Доп. информация для мастера"></textarea>
+            </div>
+          </div>
+
+          <fieldset class="form__group field-group">
+            <legend class="field-group__heading">Выберите модель бороды</legend>
+
+            <ul class="field-group__list">
+              <li class="field-group__item">
+                <label class="control control--radio">
+                  <input class="control__input" name="target" type="radio" value="admiral">
+                  <span class="control__lead">адмирал</span>
+                  <svg class="control__icon" width="52" height="49">
+                    <use xlink:href="img/beards/beard-1.svg"></use>
+                  </svg>
+                </label>
+              </li>
+              <li class="field-group__item">
+                <label class="control control--radio">
+                  <input class="control__input" name="target" type="radio" value="woodman">
+                  <span class="control__lead">лесоруб</span>
+                  <svg class="control__icon" width="58" height="68">
+                    <use xlink:href="img/beards/beard-2.svg"></use>
+                  </svg>
+                </label>
+              </li>
+              <li class="field-group__item">
+                <label class="control control--radio">
+                  <input class="control__input" name="target" type="radio" value="polarexplorer">
+                  <span class="control__lead">полярник</span>
+                  <svg class="control__icon" width="63" height="78">
+                    <use xlink:href="img/beards/beard-3.svg"></use>
+                  </svg>
+                </label>
+              </li>
+              <li class="field-group__item">
+                <label class="control control--radio">
+                  <input class="control__input" name="target" type="radio" value="boyar">
+                  <span class="control__lead">боярин</span>
+                  <svg class="control__icon" width="57" height="97">
+                    <use xlink:href="img/beards/beard-4.svg"></use>
+                  </svg>
+                </label>
+              </li>
+              <li class="field-group__item">
+                <label class="control control--radio">
+                  <input class="control__input" name="target" type="radio" value="sage">
+                  <span class="control__lead">мудрец</span>
+                  <svg class="control__icon" width="45" height="104">
+                    <use xlink:href="img/beards/beard-5.svg"></use>
+                  </svg>
+                </label>
+              </li>
+            </ul>
+          </fieldset>
+
+          <fieldset class="form__group field-group">
+            <legend class="field-group__heading">Дополнительные услуги</legend>
+
+            <ul class="field-group__list">
+              <li class="field-group__item">
+                <label class="control control--checkbox">
+                  <input class="control__input" name="additional" type="checkbox" value="paint" checked>
+                  <span class="control__lead">Подкрасить бороду</span>
+                </label>
+              </li>
+              <li class="field-group__item">
+                <label class="control control--checkbox">
+                  <input class="control__input" name="additional" type="checkbox" value=" twirl" checked>
+                  <span class="control__lead">Накрутить усы</span>
+                </label>
+              </li>
+              <li class="field-group__item">
+                <label class="control control--checkbox">
+                  <input class="control__input" name="additional" type="checkbox" value="comb">
+                  <span class="control__lead">Причесать бороду</span>
+                </label>
+              </li>
+              <li class="field-group__item">
+                <label class="control control--checkbox">
+                  <input class="control__input" name="additional" type="checkbox" value="trim">
+                  <span class="control__lead">Подровнять виски</span>
+                </label>
+              </li>
+              <li class="field-group__item">
+                <label class="control control--checkbox">
+                  <input class="control__input" name="additional" type="checkbox" value="remove">
+                  <span class="control__lead">Убрать седину</span>
+                </label>
+              </li>
+              <li class="field-group__item">
+                <label class="control control--checkbox">
+                  <input class="control__input" name="additional" type="checkbox" value="polish">
+                  <span class="control__lead">Отполировать лысину</span>
+                </label>
+              </li>
+            </ul>
+          </fieldset>
+
+          <button class="form__button button" type="submit">Отправить заявку</button>
+        </form>
+      </section>
+
+  </main>
+
+  <footer class="page-footer">
+    <div class="page-footer__wrapper">
+      <div class="page-footer__contacts contacts">
+        <b class="contacts__title">Барбершоп «Бородинский»</b>
+        <p class="contacts__text">
+          г. Санкт-Петербург, ул. Большая Конюшенная 19/8<br>
+          <a class="contacts__phone" href="tel:+78125556666">
+            <span class="contacts__phone-mobile">Тел.:</span> +7 (812) 555-66-66
+          </a>
+        </p>
+      </div>
+      <div class="page-footer__social social">
+        <b class="social__title">Давайте дружить!</b>
+        <ul class="social__list">
+          <li class="social__item">
+            <a class="social__link social__link--vkontakte" href="https://vk.com/htmlacademy">Мы в Вконтакте</a>
+          </li>
+          <li class="social__item">
+            <a class="social__link social__link--facebook" href="https://www.facebook.com/htmlacademy">Мы в Фейсбуке</a>
+          </li>
+          <li class="social__item">
+            <a class="social__link social__link--instagram" href="https://www.instagram.com/htmlacademy">Мы в Инстаграме</a>
+          </li>
+        </ul>
+      </div>
+      <div class="page-footer__copyright copyright">
+        <b class="copyright__text">Разработано:</b>
+        <a class="copyright__link" href="https://htmlacademy.ru/intensive/adaptive">HTML Academy</a>
+      </div>
+    </div>
+  </footer>
+
+  </body>
+</html>
