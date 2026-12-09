@@ -1,0 +1,22 @@
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 160px;
+  height: 50px;
+  color: $color-black;
+  background-color: $color-smoky-white;
+  border: 1px solid $color-forest-wolf;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  text-transform: uppercase;
+  text-decoration: none;
+
+  &:active {
+    background-color: $color-ash;
+    color: rgba(0, 0, 0, 0.3);
+  }
+}
+
+

@@ -1,0 +1,48 @@
+.form {
+  color: $color-black;
+}
+
+.field-group__list {
+  list-style: none;
+}
+
+.field__input {
+  margin: 0;
+  padding: 0;
+  width: 280px;
+  height: 50px;
+}
+
+.field__input::placeholder {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 30px;
+}
+
+.field-group__heading {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 27px;
+}
+
+.control__lead {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+}
+
+.control__lead {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+}
+
+.form__button {
+  width: 280px;
+  height: 50px;
+  background-color: $light-brownish-gray;
+  color: $color-white;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+}

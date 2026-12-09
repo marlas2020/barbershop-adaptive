@@ -6,38 +6,28 @@
     <link rel="stylesheet" href="./css/style.css">
   </head>
   <body>
-    <header class="page-header">
+    <header class="page__header page-header">
       <a class="page-header__logo" href="./index.html">
         <img src="img/logotype-mobile.svg" width="226" height="30" alt="Барбершоп «Бородинский»">
       </a>
-      <nav class="main-nav">
-        <button class="main-nav__toggle" type="button"><span class="visually-hidden">Открыть меню</span></button>
-        <div class="main-nav__wrapper">
-          <ul class="main-nav__list site-list">
-            <li class="site-list__item">
-              <a href="index.html">
-                Главная
-              </a>
-            </li>
+      <nav class="page-header__nav">
+        <button class="page-header__toggle" type="button"><span class="visually-hidden">Открыть меню</span></button>
+        <div class="page-header__wrapper">
+          <ul class="page-header__list site-list">
             <li class="site-list__item site-list__item--active">
-              <a>
-                Наши работы
-              </a>
+              <a href="index.html" class="site-list__link">Главная</a>
             </li>
             <li class="site-list__item">
-              <a href="form.html">
-                Записаться
-              </a>
+              <a class="site-list__link">Наши работы</a>
             </li>
             <li class="site-list__item">
-              <a href="#">
-                Контакты
-              </a>
+              <a href="form.html" class="site-list__link">Записаться</a>
             </li>
             <li class="site-list__item">
-              <a href="#">
-                HTML Academy
-              </a>
+              <a href="#" class="site-list__link">Контакты</a>
+            </li>
+            <li class="site-list__item">
+              <a href="#" class="site-list__link">HTML Academy</a>
             </li>
           </ul>
           <div class="main-nav__list user-list">
@@ -65,15 +55,15 @@
           <ul class="card__list">
             <li class="card__item">
               <svg class="card__icon" width="21" height="20"><use xlink:href="img/scissors-icon.svg"></use></svg>
-              <p class="card__text">Стрижка</p>
+              <p class="card__service">Стрижка</p>
             </li>
             <li class="card__item">
               <svg class="card__icon" width="23" height="21"><use xlink:href="img/beard-icon.svg"></use></svg>
-              <p class="card__text">Бритьё</p>
+              <p class="card__service">Бритьё</p>
             </li>
             <li class="card__item">
               <svg class="card__icon" width="45" height="12"><use xlink:href="img/mustache-icon.svg"></use></svg>
-              <p class="card__text">Усы</p>
+              <p class="card__service">Усы</p>
             </li>
           </ul>
         </article>
@@ -84,7 +74,7 @@
           <ul class="card__list">
             <li class="card__item">
               <svg class="card__icon" width="21" height="20"><use xlink:href="img/scissors-icon.svg"></use></svg>
-              <p class="card__text">Стрижка</p>
+              <p class="card__service">Стрижка</p>
             </li>
           </ul>
         </article>
@@ -95,11 +85,11 @@
           <ul class="card__list">
             <li class="card__item">
               <svg class="card__icon" width="23" height="21"><use xlink:href="img/beard-icon.svg"></use></svg>
-              <p class="card__text">Борода</p>
+              <p class="card__service">Борода</p>
             </li>
             <li class="card__item">
               <svg class="card__icon" width="45" height="12"><use xlink:href="img/mustache-icon.svg"></use></svg>
-              <p class="card__text">Усы</p>
+              <p class="card__service">Усы</p>
             </li>
           </ul>
         </article>
@@ -110,7 +100,7 @@
           <ul class="card__list">
             <li class="card__item">
               <svg class="card__icon" width="21" height="20"><use xlink:href="img/scissors-icon.svg"></use></svg>
-              <p class="card__text">Стрижка</p>
+              <p class="card__service">Стрижка</p>
             </li>
           </ul>
         </article>
@@ -126,10 +116,10 @@
               <dd class="card-row__definition">Классическая стрижка</dd>
 
               <dt class="visually-hidden">Цена</dt>
-              <dd class="card-row__definition">1 500 руб.</dd>
+              <dd class="card-row__price">1 500 руб.</dd>
 
               <dt class="visually-hidden">Дополнительные услуги</dt>
-              <dd class="card-row__definition">(с мытьём головы)</dd>
+              <dd class="card-row__optionally">(с мытьём головы)</dd>
             </dl>
           </li>
 
@@ -139,10 +129,10 @@
               <dd class="card-row__definition">Современный вариант</dd>
 
               <dt class="visually-hidden">Цена</dt>
-              <dd class="card-row__definition">1 500 руб.</dd>
+              <dd class="card-row__price">1 500 руб.</dd>
 
               <dt class="visually-hidden">Дополнительные услуги</dt>
-              <dd class="card-row__definition">(с мытьём головы)</dd>
+              <dd class="card-row__optionally">(с мытьём головы)</dd>
             </dl>
           </li>
 
@@ -152,10 +142,10 @@
               <dd class="card-row__definition">Индивидуальный подход</dd>
 
               <dt class="visually-hidden">Цена</dt>
-              <dd class="card-row__definition">2000 руб.</dd>
+              <dd class="card-row__price">2000 руб.</dd>
 
               <dt class="visually-hidden">Дополнительные услуги</dt>
-              <dd class="card-row__definition">(с мытьём головы)</dd>
+              <dd class="card-row__optionally">(с мытьём головы)</dd>
             </dl>
           </li>
 
@@ -165,10 +155,10 @@
               <dd class="card-row__definition">Бритьё головы</dd>
 
               <dt class="visually-hidden">Цена</dt>
-              <dd class="card-row__definition">500 руб.</dd>
+              <dd class="card-row__price">500 руб.</dd>
 
               <dt class="visually-hidden">Дополнительные услуги</dt>
-              <dd class="card-row__definition">(без мытья)</dd>
+              <dd class="card-row__optionally">(без мытья)</dd>
             </dl>
           </li>
 
@@ -178,17 +168,17 @@
               <dd class="card-row__definition">Бритьё головы</dd>
 
               <dt class="visually-hidden">Цена</dt>
-              <dd class="card-row__definition">1 000 руб.</dd>
+              <dd class="card-row__price">1 000 руб.</dd>
 
               <dt class="visually-hidden">Дополнительные услуги</dt>
-              <dd class="card-row__definition">(с мытьём головы)</dd>
+              <dd class="card-row__optionally">(с мытьём головы)</dd>
             </dl>
           </li>
         </ul>
 
         <div class="price__promo offer">
           <h2 class="visually-hidden">Специальное предложение</h2>
-          <svg class="card__icon" width="58" height="57"><use xlink:href="img/clock.svg"></use></svg>
+          <svg class="offer__icon" width="58" height="57"><use xlink:href="img/clock.svg"></use></svg>
           <p class="offer__text">C 10:00 до 14:00 скидка 20%</p>
         </div>
       </section>

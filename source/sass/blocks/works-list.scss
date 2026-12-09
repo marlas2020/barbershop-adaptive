@@ -1,0 +1,25 @@
+.works-list {
+  background-color: $color-smoky-white;
+}
+
+.card__author {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 27px;
+  color: $color-black;
+}
+
+.card__text {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  color: $color-black;
+}
+
+.card__service {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 27px;
+  text-transform: uppercase;
+}

@@ -6,38 +6,28 @@
   <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-  <header class="page-header">
+  <header class="page__header page-header">
     <a class="page-header__logo" href="./index.html">
       <img src="img/logotype-mobile.svg" width="226" height="30" alt="Барбершоп «Бородинский»">
     </a>
-    <nav class="main-nav">
-      <button class="main-nav__toggle" type="button"><span class="visually-hidden">Открыть меню</span></button>
-      <div class="main-nav__wrapper">
-        <ul class="main-nav__list site-list">
-          <li class="site-list__item">
-            <a href="index.html">
-              Главная
-              </a>
-          </li>
-          <li class="site-list__item">
-            <a href="photo.html">
-              Наши работы
-            </a>
-          </li>
+    <nav class="page-header__nav">
+      <button class="page-header__toggle" type="button"><span class="visually-hidden">Открыть меню</span></button>
+      <div class="page-header__wrapper">
+        <ul class="page-header__list site-list">
           <li class="site-list__item site-list__item--active">
-            <a>
-              Записаться
-            </a>
+            <a href="index.html" class="site-list__link">Главная</a>
           </li>
           <li class="site-list__item">
-            <a href="#">
-              Контакты
-            </a>
+            <a href="photo.html" class="site-list__link">Наши работы</a>
           </li>
           <li class="site-list__item">
-            <a href="#">
-              HTML Academy
-            </a>
+            <a class="site-list__link">Записаться</a>
+          </li>
+          <li class="site-list__item">
+            <a href="#" class="site-list__link">Контакты</a>
+          </li>
+          <li class="site-list__item">
+            <a href="#" class="site-list__link">HTML Academy</a>
           </li>
         </ul>
         <div class="main-nav__list user-list">
@@ -200,7 +190,7 @@
             </ul>
           </fieldset>
 
-          <button class="form__button button" type="submit">Отправить заявку</button>
+          <button class="form__button" type="submit">Отправить заявку</button>
         </form>
       </section>
 

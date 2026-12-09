@@ -1,0 +1,46 @@
+.stats {
+  color: $color-black;
+  background-color: $color-white;
+  text-align: center;
+
+  outline: 2px solid red;
+}
+
+.stats__slogan {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 40px;
+}
+
+.stats__intro {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 27px;
+}
+
+.stats__legend {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 20px;
+  color: $color-black;
+  opacity: 0.3;
+}
+
+.stats__item {
+  background-color: $color-gray-umber;
+}
+
+.stats__number {
+  font-weight: 700;
+  font-size: 72px;
+  line-height: 72px;
+  color: $color-white;
+}
+
+.stats__description {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 20px;
+  color: $color-white;
+}
+

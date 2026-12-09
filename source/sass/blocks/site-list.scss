@@ -1,0 +1,12 @@
+.site-list {
+  font-weight: 700;
+  font-size: 18px;
+  text-align: center;
+  text-transform: uppercase;
+  list-style: none;
+}
+
+.site-list__link {
+  color: $color-white;
+  text-decoration: none;
+}

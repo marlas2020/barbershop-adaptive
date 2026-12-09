@@ -1,0 +1,32 @@
+.price {
+  background-color: $color-gray-umber;
+  color: $color-white;
+}
+
+.price__heading {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 30px;
+}
+
+.price__list {
+  list-style: none;
+}
+
+.card-row__definition {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 27px;
+}
+
+.card-row__price {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 27px;
+}
+
+.card-row__optionally {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 27px;
+}
